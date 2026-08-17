@@ -1,0 +1,581 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Vedant Solanki — BCA Graduate, Python & AI Enthusiast and Web Developer. Building clean, practical and user-focused digital solutions.">
+  <meta name="theme-color" content="#0a0e1a">
+  <meta property="og:title" content="Vedant Solanki | Python & AI Enthusiast | Web Developer">
+  <meta property="og:description" content="Portfolio of Vedant Solanki — BCA Graduate, Python & AI enthusiast and web developer.">
+  <meta property="og:type" content="website">
+  <title>Vedant Solanki | Python &amp; AI Enthusiast | Web Developer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;600;700;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ============ DECORATIVE BACKGROUND ============ -->
+  <div class="bg-glow bg-glow-1" aria-hidden="true"></div>
+  <div class="bg-glow bg-glow-2" aria-hidden="true"></div>
+  <div class="bg-grid" aria-hidden="true"></div>
+
+  <!-- ============ HEADER ============ -->
+  <header class="header" id="header">
+    <div class="container nav">
+      <a href="#home" class="logo" aria-label="Vedant Solanki — home">
+        VS<span class="logo-dot">.</span>
+      </a>
+
+      <nav class="nav-links" id="navLinks" aria-label="Main navigation">
+        <a href="#home" class="nav-link active">Home</a>
+        <a href="#about" class="nav-link">About</a>
+        <a href="#skills" class="nav-link">Skills</a>
+        <a href="#courses" class="nav-link">Courses</a>
+        <a href="#projects" class="nav-link">Projects</a>
+        <a href="#contact" class="nav-link">Contact</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button class="icon-btn theme-toggle" id="themeToggle" aria-label="Toggle dark / light mode">
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"></path>
+          </svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+        </button>
+
+        <a href="#contact" class="btn btn-primary btn-sm hire-btn">Hire Me</a>
+
+        <button class="icon-btn menu-btn" id="menuBtn" aria-label="Toggle menu" aria-expanded="false">
+          <svg class="icon-burger" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+            <path d="M3 6h18M3 12h18M3 18h18"></path>
+          </svg>
+          <svg class="icon-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+            <path d="M18 6 6 18M6 6l12 12"></path>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- ============ HERO ============ -->
+    <section class="hero" id="home">
+      <div class="container hero-inner">
+        <div class="hero-content">
+          <span class="hero-badge reveal">
+            <span class="status-dot"></span>
+            Available for freelance projects
+          </span>
+
+          <h1 class="reveal">Hi, I'm <span class="gradient-text">Vedant Solanki</span></h1>
+
+          <p class="hero-role reveal">
+            BCA Graduate <span class="role-sep">|</span>
+            <span id="typed" class="typed-text"></span><span class="typed-caret" aria-hidden="true"></span>
+          </p>
+
+          <p class="hero-desc reveal">
+            I build clean, practical and user-focused digital solutions while continuously
+            growing my skills in Python, AI and modern web technologies.
+          </p>
+
+          <div class="hero-btns reveal">
+            <a href="#contact" class="btn btn-primary">Hire Me</a>
+            <a href="#projects" class="btn btn-outline">View Projects</a>
+          </div>
+
+          <div class="hero-socials reveal">
+            <!-- TODO: replace # with your GitHub profile URL -->
+            <a href="#" class="social-btn" aria-label="GitHub (placeholder link)">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M12 .5A11.5 11.5 0 0 0 .5 12a11.5 11.5 0 0 0 7.86 10.92c.58.1.79-.25.79-.56v-2c-3.2.7-3.88-1.37-3.88-1.37-.52-1.34-1.28-1.7-1.28-1.7-1.04-.71.08-.7.08-.7 1.15.08 1.76 1.18 1.76 1.18 1.03 1.76 2.7 1.25 3.36.96.1-.75.4-1.25.72-1.54-2.55-.29-5.24-1.28-5.24-5.7 0-1.26.45-2.29 1.18-3.1-.12-.29-.51-1.46.11-3.05 0 0 .97-.31 3.18 1.18a11.1 11.1 0 0 1 5.79 0c2.2-1.5 3.17-1.18 3.17-1.18.63 1.59.24 2.76.12 3.05.74.81 1.18 1.84 1.18 3.1 0 4.43-2.7 5.41-5.27 5.7.42.36.79 1.07.79 2.16v3.2c0 .31.21.67.8.56A11.5 11.5 0 0 0 23.5 12 11.5 11.5 0 0 0 12 .5Z"></path>
+              </svg>
+              GitHub
+            </a>
+            <!-- TODO: replace # with your LinkedIn profile URL -->
+            <a href="#" class="social-btn" aria-label="LinkedIn (placeholder link)">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M20.45 20.45h-3.55v-5.57c0-1.33-.03-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12zM7.12 20.45H3.56V9h3.56v11.45z"></path>
+              </svg>
+              LinkedIn
+            </a>
+          </div>
+        </div>
+
+        <div class="hero-visual reveal" aria-hidden="true">
+          <div class="code-card">
+            <div class="code-dots">
+              <span></span><span></span><span></span>
+            </div>
+            <pre><code><span class="c-keyword">const</span> <span class="c-var">developer</span> = {
+  name: <span class="c-string">'Vedant Solanki'</span>,
+  role: <span class="c-string">'BCA Graduate'</span>,
+  focus: [<span class="c-string">'Python'</span>, <span class="c-string">'AI'</span>, <span class="c-string">'Web'</span>],
+  <span class="c-keyword">status</span>: <span class="c-string">'Learning &amp; Building'</span>
+};</code></pre>
+          </div>
+          <div class="chip chip-1">Python</div>
+          <div class="chip chip-2">AI</div>
+          <div class="chip chip-3">ML</div>
+          <div class="chip chip-4">Git</div>
+        </div>
+      </div>
+
+      <a href="#about" class="scroll-hint" aria-label="Scroll down">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M6 9l6 6 6-6"></path>
+        </svg>
+      </a>
+    </section>
+
+    <!-- ============ ABOUT ============ -->
+    <section class="section" id="about">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-tag">About Me</span>
+          <h2 class="section-title">Who I <span class="gradient-text">Am</span></h2>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-text reveal">
+            <p>
+              I'm a BCA graduate passionate about technology, Python, AI and web development.
+              I enjoy turning ideas into simple, useful and visually appealing digital products.
+              I'm continuously learning and looking forward to working on real-world projects.
+            </p>
+            <p>
+              My journey started with Python and web fundamentals, and has grown into exploring
+              machine learning, generative AI and building responsive websites that feel great
+              on any device.
+            </p>
+            <div class="about-facts">
+              <div class="fact">
+                <span class="fact-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 10v6M2 10l10-5 10 5-10 5z"></path><path d="M6 12v5c3 3 9 3 12 0v-5"></path></svg>
+                </span>
+                <div><strong>Education</strong><span>BCA Graduate</span></div>
+              </div>
+              <div class="fact">
+                <span class="fact-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><path d="M2 12h20M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path></svg>
+                </span>
+                <div><strong>Location</strong><span>India</span></div>
+              </div>
+              <div class="fact">
+                <span class="fact-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="20" height="14" rx="2"></rect><path d="M8 21h8M12 17v4"></path></svg>
+                </span>
+                <div><strong>Focus</strong><span>Python · AI · Web Dev</span></div>
+              </div>
+              <div class="fact">
+                <span class="fact-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"></polyline></svg>
+                </span>
+                <div><strong>Mindset</strong><span>Always learning</span></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="about-card reveal">
+            <div class="about-card-top">
+              <div class="avatar">VS</div>
+              <div>
+                <h3>Vedant Solanki</h3>
+                <p>BCA Graduate · Python &amp; AI Enthusiast</p>
+              </div>
+            </div>
+            <ul class="about-list">
+              <li><span>Name</span>Vedant Solanki</li>
+              <li><span>Education</span>BCA Graduate</li>
+              <li><span>Location</span>India</li>
+              <li><span>Email</span>solankivedant760@gmail.com</li>
+              <li><span>Phone</span>+91 96173 28555</li>
+              <li><span>Status</span>Open to opportunities</li>
+            </ul>
+            <a href="#contact" class="btn btn-primary btn-block">Let's Work Together</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ SKILLS ============ -->
+    <section class="section section-alt" id="skills">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-tag">Skills</span>
+          <h2 class="section-title">My <span class="gradient-text">Toolkit</span></h2>
+          <p class="section-sub">The technologies I use to build and keep growing.</p>
+        </div>
+
+        <div class="skills-grid">
+          <div class="skill-card reveal">
+            <span class="skill-icon" style="--ic: #3776ab;">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M11.9 2c-4.9.1-7.1 1.9-7.1 4.9v.2c0 2.2 1.6 3.5 4.6 4.1l1.8.4.5 3.7H8.7c-2.7 0-4.9 2.1-4.9 4.8v.3c0 2.9 2.4 4.9 5.4 4.9h4.3c2.7 0 4.7-2 4.7-4.8v-.2c0-2.3-1.4-3.7-4-4.3l-1.9-.4-.4-3.7h2.5c2.6 0 4.4-2 4.4-4.7v-.3c0-3-2.3-4.9-7-4.9zM9.3 4.9c.7 0 1.2.6 1.2 1.3 0 .7-.5 1.2-1.2 1.2-.7 0-1.2-.5-1.2-1.2 0-.7.5-1.3 1.2-1.3zm5.7 13.8c.7 0 1.3.5 1.3 1.2 0 .7-.6 1.2-1.3 1.2-.7 0-1.2-.5-1.2-1.2 0-.7.5-1.2 1.2-1.2z"></path></svg>
+            </span>
+            <h3>Python</h3>
+            <p>Core programming, scripting and building practical mini applications.</p>
+          </div>
+
+          <div class="skill-card reveal">
+            <span class="skill-icon" style="--ic: #f97316;">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7.5 3h11L18 4.7l-.7 9.5-4.8 1.4-4.8-1.4-.4-4.2h2.2l.2 2.7 2.8.8 2.8-.8.3-3.4H7.4L7.5 3z"></path><path d="M7.5 15.6l.2 2.3 4.3 1.3 4.2-1.3.2-1.7H18.7l-.3 3.4-6.5 2-6.6-2-.5-6.3z" opacity=".6"></path></svg>
+            </span>
+            <h3>HTML &amp; CSS</h3>
+            <p>Semantic markup and modern, responsive styling that looks good everywhere.</p>
+          </div>
+
+          <div class="skill-card reveal">
+            <span class="skill-icon" style="--ic: #eab308;">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3 3h18v18H3V3zm4.7 9.6h3.3V15h-1v-1.7H8.7V18h-1v-4.7zm3.3-1.2H8.1V8h3.9v1.5H9.7v1h3.4V10H11v1.4zm3.4 0h-2.3V12h2.3v1.5H12.1v4.6h-1V10h4V12h.3v1.4z"></path></svg>
+            </span>
+            <h3>JavaScript Basics</h3>
+            <p>Adding interactivity to the web — DOM, events and dynamic UI.</p>
+          </div>
+
+          <div class="skill-card reveal">
+            <span class="skill-icon" style="--ic: #f05252;">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5A11.5 11.5 0 0 0 .5 12a11.5 11.5 0 0 0 7.86 10.92c.58.1.79-.25.79-.56v-2c-3.2.7-3.88-1.37-3.88-1.37-.52-1.34-1.28-1.7-1.28-1.7-1.04-.71.08-.7.08-.7 1.15.08 1.76 1.18 1.76 1.18 1.03 1.76 2.7 1.25 3.36.96.1-.75.4-1.25.72-1.54-2.55-.29-5.24-1.28-5.24-5.7 0-1.26.45-2.29 1.18-3.1-.12-.29-.51-1.46.11-3.05 0 0 .97-.31 3.18 1.18a11.1 11.1 0 0 1 5.79 0c2.2-1.5 3.17-1.18 3.17-1.18.63 1.59.24 2.76.12 3.05.74.81 1.18 1.84 1.18 3.1 0 4.43-2.7 5.41-5.27 5.7.42.36.79 1.07.79 2.16v3.2c0 .31.21.67.8.56A11.5 11.5 0 0 0 23.5 12 11.5 11.5 0 0 0 12 .5Z"></path></svg>
+            </span>
+            <h3>Git &amp; GitHub</h3>
+            <p>Version control workflows, collaboration and hosting my work.</p>
+          </div>
+
+          <div class="skill-card reveal">
+            <span class="skill-icon" style="--ic: #8b5cf6;">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3a9 9 0 1 0 9 9c0-.46-.04-.92-.1-1.36a5.39 5.39 0 0 1-4.4 2.26 5.4 5.4 0 0 1-3.14-9.8c-.44-.06-.9-.1-1.36-.1z"></path></svg>
+            </span>
+            <h3>AI &amp; GenAI Fundamentals</h3>
+            <p>Understanding AI concepts and working with generative AI tools and models.</p>
+          </div>
+
+          <div class="skill-card reveal">
+            <span class="skill-icon" style="--ic: #22d3ee;">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"></path><path d="M12 22V12M3.3 7l8.7 5 8.7-5"></path></svg>
+            </span>
+            <h3>Machine Learning Fundamentals</h3>
+            <p>Core ML concepts, datasets and small hands-on learning experiments.</p>
+          </div>
+
+          <div class="skill-card reveal">
+            <span class="skill-icon" style="--ic: #06b6d4;">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="3" width="20" height="14" rx="2"></rect><path d="M8 21h8M12 17v4"></path></svg>
+            </span>
+            <h3>Responsive Web Design</h3>
+            <p>Mobile-first layouts that adapt cleanly across phones, tablets and desktops.</p>
+          </div>
+
+          <div class="skill-card reveal">
+            <span class="skill-icon" style="--ic: #34d399;">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18h6M10 22h4M12 2a7 7 0 0 0-4 12.74c1 .6 1.5 1.91 1.5 3.26h5c0-1.35.5-2.66 1.5-3.26A7 7 0 0 0 12 2z"></path></svg>
+            </span>
+            <h3>Problem Solving</h3>
+            <p>Breaking down challenges and writing clear, logical solutions.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ COURSES ============ -->
+    <section class="section" id="courses">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-tag">Courses &amp; Learning</span>
+          <h2 class="section-title">Continuous <span class="gradient-text">Learning</span></h2>
+          <p class="section-sub">Courses and learning paths that are shaping my skills.</p>
+        </div>
+
+        <div class="courses-grid">
+          <div class="course-card reveal">
+            <span class="course-icon" style="--cc: #34d399;">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3 2 8l10 5 10-5-10-5z"></path><path d="M6 10.5V15c0 1.5 2.7 3 6 3s6-1.5 6-3v-4.5"></path><path d="M22 8v5"></path></svg>
+            </span>
+            <h3>AI For Everyone</h3>
+            <p>by Andrew Ng</p>
+          </div>
+
+          <div class="course-card reveal">
+            <span class="course-icon" style="--cc: #8b5cf6;">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3a9 9 0 1 0 9 9c0-.46-.04-.92-.1-1.36a5.39 5.39 0 0 1-4.4 2.26 5.4 5.4 0 0 1-3.14-9.8c-.44-.06-.9-.1-1.36-.1z"></path></svg>
+            </span>
+            <h3>Generative AI Fundamentals</h3>
+            <p>Concepts, tools and real-world use of generative AI</p>
+          </div>
+
+          <div class="course-card reveal">
+            <span class="course-icon" style="--cc: #3776ab;">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M11.9 2c-4.9.1-7.1 1.9-7.1 4.9v.2c0 2.2 1.6 3.5 4.6 4.1l1.8.4.5 3.7H8.7c-2.7 0-4.9 2.1-4.9 4.8v.3c0 2.9 2.4 4.9 5.4 4.9h4.3c2.7 0 4.7-2 4.7-4.8v-.2c0-2.3-1.4-3.7-4-4.3l-1.9-.4-.4-3.7h2.5c2.6 0 4.4-2 4.4-4.7v-.3c0-3-2.3-4.9-7-4.9zM9.3 4.9c.7 0 1.2.6 1.2 1.3 0 .7-.5 1.2-1.2 1.2-.7 0-1.2-.5-1.2-1.2 0-.7.5-1.3 1.2-1.3zm5.7 13.8c.7 0 1.3.5 1.3 1.2 0 .7-.6 1.2-1.3 1.2-.7 0-1.2-.5-1.2-1.2 0-.7.5-1.2 1.2-1.2z"></path></svg>
+            </span>
+            <h3>Python Programming</h3>
+            <p>Strong foundation in Python fundamentals</p>
+          </div>
+
+          <div class="course-card reveal">
+            <span class="course-icon" style="--cc: #22d3ee;">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"></path><path d="M12 22V12M3.3 7l8.7 5 8.7-5"></path></svg>
+            </span>
+            <h3>Machine Learning Fundamentals</h3>
+            <p>Core ML ideas and hands-on basics</p>
+          </div>
+
+          <div class="course-card reveal">
+            <span class="course-icon" style="--cc: #f97316;">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 21V8l8-5 8 5v13"></path><path d="M9 21v-6h6v6"></path><path d="M9 12h6"></path></svg>
+            </span>
+            <h3>Deep Learning Fundamentals</h3>
+            <p>Neural networks and deep learning basics</p>
+          </div>
+
+          <div class="course-card reveal">
+            <span class="course-icon" style="--cc: #f05252;">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5A11.5 11.5 0 0 0 .5 12a11.5 11.5 0 0 0 7.86 10.92c.58.1.79-.25.79-.56v-2c-3.2.7-3.88-1.37-3.88-1.37-.52-1.34-1.28-1.7-1.28-1.7-1.04-.71.08-.7.08-.7 1.15.08 1.76 1.18 1.76 1.18 1.03 1.76 2.7 1.25 3.36.96.1-.75.4-1.25.72-1.54-2.55-.29-5.24-1.28-5.24-5.7 0-1.26.45-2.29 1.18-3.1-.12-.29-.51-1.46.11-3.05 0 0 .97-.31 3.18 1.18a11.1 11.1 0 0 1 5.79 0c2.2-1.5 3.17-1.18 3.17-1.18.63 1.59.24 2.76.12 3.05.74.81 1.18 1.84 1.18 3.1 0 4.43-2.7 5.41-5.27 5.7.42.36.79 1.07.79 2.16v3.2c0 .31.21.67.8.56A11.5 11.5 0 0 0 23.5 12 11.5 11.5 0 0 0 12 .5Z"></path></svg>
+            </span>
+            <h3>Git &amp; GitHub</h3>
+            <p>Version control and collaboration basics</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ PROJECTS ============ -->
+    <section class="section section-alt" id="projects">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-tag">Projects</span>
+          <h2 class="section-title">Things I've <span class="gradient-text">Built</span></h2>
+          <p class="section-sub">A look at what I'm creating while I learn and grow.</p>
+        </div>
+
+        <div class="projects-grid">
+          <!-- Project 1 -->
+          <article class="project-card reveal">
+            <div class="project-thumb thumb-1" aria-hidden="true">
+              <div class="thumb-svg">
+                <svg viewBox="0 0 120 120" aria-hidden="true">
+                  <circle cx="40" cy="52" r="20" fill="none" stroke="currentColor" stroke-width="5"/>
+                  <circle cx="80" cy="52" r="20" fill="none" stroke="currentColor" stroke-width="5"/>
+                  <path d="M28 70l8 30h28l8-30" fill="none" stroke="currentColor" stroke-width="5"/>
+                  <path d="M50 22l-4-10M70 22l4-10M60 18l-2-8" stroke="currentColor" stroke-width="5" stroke-linecap="round"/>
+                  <circle cx="58" cy="18" r="5" fill="currentColor"/>
+                </svg>
+              </div>
+            </div>
+            <div class="project-body">
+              <h3>Vegetable E-Commerce Website</h3>
+              <p>Responsive vegetable shopping website with product cards, categories and a clean UI.</p>
+              <div class="project-tags">
+                <span>HTML &amp; CSS</span>
+                <span>JavaScript</span>
+                <span>Responsive</span>
+              </div>
+              <div class="project-links">
+                <!-- TODO: replace # with your GitHub repo URL -->
+                <a href="#" class="project-link" aria-label="View project on GitHub (placeholder)">
+                  <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5A11.5 11.5 0 0 0 .5 12a11.5 11.5 0 0 0 7.86 10.92c.58.1.79-.25.79-.56v-2c-3.2.7-3.88-1.37-3.88-1.37-.52-1.34-1.28-1.7-1.28-1.7-1.04-.71.08-.7.08-.7 1.15.08 1.76 1.18 1.76 1.18 1.03 1.76 2.7 1.25 3.36.96.1-.75.4-1.25.72-1.54-2.55-.29-5.24-1.28-5.24-5.7 0-1.26.45-2.29 1.18-3.1-.12-.29-.51-1.46.11-3.05 0 0 .97-.31 3.18 1.18a11.1 11.1 0 0 1 5.79 0c2.2-1.5 3.17-1.18 3.17-1.18.63 1.59.24 2.76.12 3.05.74.81 1.18 1.84 1.18 3.1 0 4.43-2.7 5.41-5.27 5.7.42.36.79 1.07.79 2.16v3.2c0 .31.21.67.8.56A11.5 11.5 0 0 0 23.5 12 11.5 11.5 0 0 0 12 .5Z"></path></svg>
+                  View on GitHub
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 2 -->
+          <article class="project-card reveal">
+            <div class="project-thumb thumb-2" aria-hidden="true">
+              <div class="thumb-svg">
+                <svg viewBox="0 0 120 120" aria-hidden="true">
+                  <rect x="20" y="14" width="80" height="60" rx="6" fill="none" stroke="currentColor" stroke-width="5"/>
+                  <path d="M28 34l8 8 8-8M28 50l8 8 8-8M52 34h22M52 50h22M28 66h64" stroke="currentColor" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+                  <path d="M40 84h40" stroke="currentColor" stroke-width="5" stroke-linecap="round"/>
+                </svg>
+              </div>
+            </div>
+            <div class="project-body">
+              <h3>Python Mini Projects</h3>
+              <p>Beginner-friendly Python applications demonstrating programming fundamentals.</p>
+              <div class="project-tags">
+                <span>Python</span>
+                <span>Programming</span>
+              </div>
+              <div class="project-links">
+                <!-- TODO: replace # with your GitHub repo URL -->
+                <a href="#" class="project-link" aria-label="View project on GitHub (placeholder)">
+                  <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5A11.5 11.5 0 0 0 .5 12a11.5 11.5 0 0 0 7.86 10.92c.58.1.79-.25.79-.56v-2c-3.2.7-3.88-1.37-3.88-1.37-.52-1.34-1.28-1.7-1.28-1.7-1.04-.71.08-.7.08-.7 1.15.08 1.76 1.18 1.76 1.18 1.03 1.76 2.7 1.25 3.36.96.1-.75.4-1.25.72-1.54-2.55-.29-5.24-1.28-5.24-5.7 0-1.26.45-2.29 1.18-3.1-.12-.29-.51-1.46.11-3.05 0 0 .97-.31 3.18 1.18a11.1 11.1 0 0 1 5.79 0c2.2-1.5 3.17-1.18 3.17-1.18.63 1.59.24 2.76.12 3.05.74.81 1.18 1.84 1.18 3.1 0 4.43-2.7 5.41-5.27 5.7.42.36.79 1.07.79 2.16v3.2c0 .31.21.67.8.56A11.5 11.5 0 0 0 23.5 12 11.5 11.5 0 0 0 12 .5Z"></path></svg>
+                  View on GitHub
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 3 -->
+          <article class="project-card reveal">
+            <div class="project-thumb thumb-3" aria-hidden="true">
+              <div class="thumb-svg">
+                <svg viewBox="0 0 120 120" aria-hidden="true">
+                  <circle cx="60" cy="60" r="22" fill="none" stroke="currentColor" stroke-width="5"/>
+                  <path d="M60 38a22 22 0 0 1 15 5l-15 17z" fill="currentColor"/>
+                  <circle cx="42" cy="60" r="4" fill="currentColor"/>
+                  <circle cx="78" cy="60" r="4" fill="currentColor"/>
+                  <path d="M60 82v14M48 96h24" stroke="currentColor" stroke-width="5" stroke-linecap="round"/>
+                </svg>
+              </div>
+            </div>
+            <div class="project-body">
+              <h3>AI/ML Learning Projects</h3>
+              <p>Small practical projects exploring machine learning and generative AI concepts.</p>
+              <div class="project-tags">
+                <span>Python</span>
+                <span>Machine Learning</span>
+                <span>GenAI</span>
+              </div>
+              <div class="project-links">
+                <!-- TODO: replace # with your GitHub repo URL -->
+                <a href="#" class="project-link" aria-label="View project on GitHub (placeholder)">
+                  <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5A11.5 11.5 0 0 0 .5 12a11.5 11.5 0 0 0 7.86 10.92c.58.1.79-.25.79-.56v-2c-3.2.7-3.88-1.37-3.88-1.37-.52-1.34-1.28-1.7-1.28-1.7-1.04-.71.08-.7.08-.7 1.15.08 1.76 1.18 1.76 1.18 1.03 1.76 2.7 1.25 3.36.96.1-.75.4-1.25.72-1.54-2.55-.29-5.24-1.28-5.24-5.7 0-1.26.45-2.29 1.18-3.1-.12-.29-.51-1.46.11-3.05 0 0 .97-.31 3.18 1.18a11.1 11.1 0 0 1 5.79 0c2.2-1.5 3.17-1.18 3.17-1.18.63 1.59.24 2.76.12 3.05.74.81 1.18 1.84 1.18 3.1 0 4.43-2.7 5.41-5.27 5.7.42.36.79 1.07.79 2.16v3.2c0 .31.21.67.8.56A11.5 11.5 0 0 0 23.5 12 11.5 11.5 0 0 0 12 .5Z"></path></svg>
+                  View on GitHub
+                </a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CONTACT ============ -->
+    <section class="section" id="contact">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-tag">Contact</span>
+          <h2 class="section-title">Let's <span class="gradient-text">Connect</span></h2>
+          <p class="section-sub">Have a project in mind or want to collaborate? Say hello.</p>
+        </div>
+
+        <div class="contact-grid">
+          <div class="contact-info reveal">
+            <a class="contact-card" href="tel:+919617328555">
+              <span class="contact-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+              </span>
+              <div>
+                <h3>Phone</h3>
+                <p>+91 96173 28555</p>
+              </div>
+            </a>
+
+            <a class="contact-card" href="mailto:solankivedant760@gmail.com">
+              <span class="contact-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"></rect><path d="m22 7-10 5L2 7"></path></svg>
+              </span>
+              <div>
+                <h3>Email</h3>
+                <p>solankivedant760@gmail.com</p>
+              </div>
+            </a>
+
+            <div class="contact-card">
+              <span class="contact-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+              </span>
+              <div>
+                <h3>Location</h3>
+                <p>India</p>
+              </div>
+            </div>
+
+            <div class="contact-card">
+              <span class="contact-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><path d="M8 14s1.5 2 4 2 4-2 4-2"></path><path d="M9 9h.01M15 9h.01"></path></svg>
+              </span>
+              <div>
+                <h3>Status</h3>
+                <p>Open to freelance &amp; learning projects</p>
+              </div>
+            </div>
+          </div>
+
+          <form class="contact-form reveal" id="contactForm" novalidate>
+            <div class="form-row">
+              <div class="form-field">
+                <label for="contactName">Name</label>
+                <input type="text" id="contactName" placeholder="Your name" autocomplete="name">
+              </div>
+              <div class="form-field">
+                <label for="contactEmail">Email</label>
+                <input type="email" id="contactEmail" placeholder="your@email.com" autocomplete="email">
+              </div>
+            </div>
+            <div class="form-field">
+              <label for="contactSubject">Subject</label>
+              <input type="text" id="contactSubject" placeholder="What is this about?">
+            </div>
+            <div class="form-field">
+              <label for="contactMessage">Message</label>
+              <textarea id="contactMessage" rows="5" placeholder="Tell me about your project..."></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary btn-block">Send Message</button>
+            <p class="form-note" id="formNote" role="status"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <a href="#home" class="logo">VS<span class="logo-dot">.</span></a>
+        <p>Building clean, practical and user-focused digital solutions with Python, AI and the web.</p>
+        <div class="footer-socials">
+          <!-- TODO: replace # with your GitHub profile URL -->
+          <a href="#" class="social-btn" aria-label="GitHub (placeholder link)">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5A11.5 11.5 0 0 0 .5 12a11.5 11.5 0 0 0 7.86 10.92c.58.1.79-.25.79-.56v-2c-3.2.7-3.88-1.37-3.88-1.37-.52-1.34-1.28-1.7-1.28-1.7-1.04-.71.08-.7.08-.7 1.15.08 1.76 1.18 1.76 1.18 1.03 1.76 2.7 1.25 3.36.96.1-.75.4-1.25.72-1.54-2.55-.29-5.24-1.28-5.24-5.7 0-1.26.45-2.29 1.18-3.1-.12-.29-.51-1.46.11-3.05 0 0 .97-.31 3.18 1.18a11.1 11.1 0 0 1 5.79 0c2.2-1.5 3.17-1.18 3.17-1.18.63 1.59.24 2.76.12 3.05.74.81 1.18 1.84 1.18 3.1 0 4.43-2.7 5.41-5.27 5.7.42.36.79 1.07.79 2.16v3.2c0 .31.21.67.8.56A11.5 11.5 0 0 0 23.5 12 11.5 11.5 0 0 0 12 .5Z"></path></svg>
+          </a>
+          <!-- TODO: replace # with your LinkedIn profile URL -->
+          <a href="#" class="social-btn" aria-label="LinkedIn (placeholder link)">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.45 20.45h-3.55v-5.57c0-1.33-.03-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12zM7.12 20.45H3.56V9h3.56v11.45z"></path></svg>
+          </a>
+        </div>
+      </div>
+      <nav class="footer-links" aria-label="Footer navigation">
+        <h3>Navigate</h3>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#courses">Courses</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <div class="footer-links" aria-label="Contact links">
+        <h3>Contact</h3>
+        <a href="tel:+919617328555">+91 96173 28555</a>
+        <a href="mailto:solankivedant760@gmail.com">solankivedant760@gmail.com</a>
+        <span>India</span>
+      </div>
+      <div class="footer-cta">
+        <h3>Have a project in mind?</h3>
+        <p>I'd love to hear about it and help turn your idea into reality.</p>
+        <a href="#contact" class="btn btn-outline btn-sm">Hire Me</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="container">
+        <p>© <span id="year">2026</span> <strong>Vedant Solanki</strong>. Built with passion, Python &amp; the web.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ============ BACK TO TOP ============ -->
+  <button class="back-to-top" id="backToTop" aria-label="Back to top">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <path d="M18 15l-6-6-6 6"></path>
+    </svg>
+  </button>
+
+  <script src="script.js"></script>
+</body>
+</html>
